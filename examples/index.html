@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@anubhavguptabhaya/tilt-3d Demo</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: radial-gradient(circle at top, #1f2937, #0b1120);
+        color: #f8fafc;
+      }
+      .card {
+        width: 320px;
+        padding: 2rem;
+        border-radius: 20px;
+        background: linear-gradient(145deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.95));
+        border: 1px solid rgba(148, 163, 184, 0.2);
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.55);
+      }
+      .badge {
+        display: inline-block;
+        padding: 0.3rem 0.7rem;
+        border-radius: 999px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        background: rgba(56, 189, 248, 0.16);
+        color: #7dd3fc;
+      }
+      h1 {
+        margin: 1rem 0 0.5rem;
+        font-size: 1.75rem;
+      }
+      p {
+        margin: 0 0 1.5rem;
+        line-height: 1.5;
+        color: #cbd5e1;
+      }
+      button {
+        width: 100%;
+        padding: 0.75rem 1rem;
+        border: none;
+        border-radius: 12px;
+        font-weight: 600;
+        color: #0b1120;
+        background: linear-gradient(90deg, #38bdf8, #818cf8);
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <article
+      class="card"
+      data-tilt
+      data-tilt-max="18"
+      data-tilt-glare="true"
+      data-tilt-max-glare="0.28"
+    >
+      <span class="badge" data-tilt-depth="40">ZERO DEPENDENCIES</span>
+      <h1 data-tilt-depth="65">tilt-3d</h1>
+      <p data-tilt-depth="45">
+        Smooth, accessible 3D tilt and parallax layers powered by Pointer Events.
+      </p>
+      <button type="button" data-tilt-depth="30">Hover to tilt</button>
+    </article>
+
+    <script type="module">
+      import { initTiltAll } from '../dist/index.js';
+      initTiltAll();
+    </script>
+  </body>
+</html>

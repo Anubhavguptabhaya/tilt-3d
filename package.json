@@ -1,0 +1,66 @@
+{
+  "name": "@anubhavguptabhaya/tilt-3d",
+  "version": "0.1.0",
+  "description": "Zero-dependency, accessible 3D tilt and parallax card effect with TypeScript support",
+  "license": "MIT",
+  "author": "Anubhav Guptabhaya <anubhavguptabhaya@gmail.com>",
+  "homepage": "https://github.com/Anubhavguptabhaya/tilt-3d#readme",
+  "bugs": {
+    "url": "https://github.com/Anubhavguptabhaya/tilt-3d/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anubhavguptabhaya/tilt-3d.git"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "3d",
+    "tilt",
+    "parallax",
+    "card",
+    "animation",
+    "hover",
+    "pointer-events",
+    "zero-dependency",
+    "typescript",
+    "accessibility"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
