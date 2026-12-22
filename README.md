@@ -1,5 +1,10 @@
 # `@anguptab/tilt-3d`
 
+[![npm version](https://img.shields.io/npm/v/@anguptab/tilt-3d)](https://www.npmjs.com/package/@anguptab/tilt-3d)
+[![CI](https://github.com/Anubhavguptabhaya/tilt-3d/actions/workflows/ci.yml/badge.svg)](https://github.com/Anubhavguptabhaya/tilt-3d/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](./package.json)
+
 Zero-dependency, accessible 3D tilt and parallax card effect with full TypeScript support.
 
 Extracted and generalized from [3D-Card-Animation-using-CSS-and-JavaScript](https://github.com/Anubhavguptabhaya/3D-Card-Animation-using-CSS-and-JavaScript):
@@ -75,7 +80,11 @@ npm test
 npm run build
 ```
 
-Open `examples/index.html` through a local server after building to preview the demo card.
+Open `examples/index.html` through a local server after building (for example `npx serve .` -> `/examples/`) to preview the interactive demo card.
+
+## Contributing
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## License
 
