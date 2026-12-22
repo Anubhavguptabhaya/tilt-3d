@@ -1,4 +1,4 @@
-# `@anubhavguptabhaya/tilt-3d`
+# `@anguptab/tilt-3d`
 
 Zero-dependency, accessible 3D tilt and parallax card effect with full TypeScript support.
 
@@ -12,7 +12,7 @@ Extracted and generalized from [3D-Card-Animation-using-CSS-and-JavaScript](http
 ## Install
 
 ```bash
-npm install @anubhavguptabhaya/tilt-3d
+npm install @anguptab/tilt-3d
 ```
 
 ## Quick Start
@@ -20,7 +20,7 @@ npm install @anubhavguptabhaya/tilt-3d
 ### JavaScript / TypeScript API
 
 ```ts
-import { createTilt } from '@anubhavguptabhaya/tilt-3d';
+import { createTilt } from '@anguptab/tilt-3d';
 
 const tilt = createTilt('.card', {
   maxTilt: 15,
@@ -42,7 +42,7 @@ tilt.destroy();
 </div>
 
 <script type="module">
-  import { initTiltAll } from '@anubhavguptabhaya/tilt-3d';
+  import { initTiltAll } from '@anguptab/tilt-3d';
   initTiltAll();
 </script>
 ```

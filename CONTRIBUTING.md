@@ -1,4 +1,4 @@
-# Contributing to `@anubhavguptabhaya/tilt-3d`
+# Contributing to `@anguptab/tilt-3d`
 
 Thanks for helping improve this package!
 
